@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Showcase - Coding App</title>
+  <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    /* Navigation */
+    nav {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+        padding: 1rem 0;
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    nav .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #667eea;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 2rem;
+        list-style: none;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: #333;
+        font-weight: 500;
+        transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+        color: #667eea;
+    }
+
+    /* Hero Section */
+    .hero {
+        text-align: center;
+        padding: 3rem 0 2rem 0; /* Reduced padding */
+        background: linear-gradient(135deg, rgba(102, 126, 234, 0.9), rgba(118, 75, 162, 0.9));
+        color: white;
+        margin-top: 80px; /* Account for fixed nav */
+    }
+
+    .hero h1 {
+        font-size: 2.5rem; /* Reduced from 3rem */
+        margin-bottom: 1rem;
+        animation: fadeInUp 1s ease-out;
+    }
+
+    .hero p {
+        font-size: 1.1rem; /* Reduced from 1.2rem */
+        margin-bottom: 0;
+        animation: fadeInUp 1s ease-out 0.2s both;
+    }
+    
+    /* Main Content */
+    .project-container {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 2rem;
+    }
+
+    .screenshot-section {
+        margin-bottom: 3rem;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 0 12px rgba(0,0,0,0.05);
+        overflow: hidden;
+    }
+
+    .screenshot-img {
+        width: 90%;
+        display: block;
+        border-bottom: 1px solid #ddd;
+        max-height: 400px; /* Limit image height */
+        object-fit: cover; /* Maintain aspect ratio */
+    }
+
+    .screenshot-content {
+        padding: 1rem 1.5rem;
+    }
+
+    .screenshot-title {
+        font-size: 1.5rem;
+        margin: 0.5rem 0;
+    }
+
+    .screenshot-description {
+        font-size: 1rem;
+        color: #555;
+        line-height: 1.6;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .nav-links {
+            display: none;
+        }
+
+        .hero h1 {
+            font-size: 2rem;
+        }
+
+        .hero p {
+            font-size: 1rem;
+        }
+
+        .screenshot-title {
+            font-size: 1.25rem;
+        }
+
+        .project-container {
+            padding: 1rem;
+        }
+
+        .hero {
+            padding: 2rem 0 1.5rem 0;
+        }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="container">
+        <div class="logo">Owethu Nkonyane</div>
+        <ul class="nav-links">
+            <li><a href="Portfolio Site.html">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+          <!--  <li><a href="#contact">Contact</a></li> -->
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h1>My CTFX Trading WebApp Project</h1>
+        <p>This project is a comprehensive web application that combines chat functionality, calendar, announcements, bookings, course material and progress tracker. Built using HTML, CSS, JavaScript, and Firebase, the application is designed to offer smooth user experiences with essential modern tools. This application was a demo for a real company and is not the final project but only a template, this was for a school project.</p>
+    </div>
+</section>
+
+<!-- Main Content -->
+<div class="project-container">
+    <!-- Sign Up -->
+    <div class="screenshot-section">
+        <img src="D:\Portfolio Website\Signup.PNG" alt="Signup" class="screenshot-img" />
+        <div class="screenshot-content">
+            <h2 class="screenshot-title">Sign Up</h2>
+             <p class="screenshot-description">
+                This is the user authentication page, designed with input validation and Firebase login integration. It includes error handling and smooth transitions for a better UX.
+            </p> 
+        </div>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="screenshot-section">
+        <img src="D:\Portfolio Website\Dashboard.PNG" alt="Dashboard" class="screenshot-img" />
+        <div class="screenshot-content">
+            <h2 class="screenshot-title">Dashboard</h2>
+        </div>
+    </div>
+
+    <!-- Calendar -->
+    <div class="screenshot-section">
+        <img src="D:\Portfolio Website\Calendar.PNG" alt="Calendar Page" class="screenshot-img" />
+        <div class="screenshot-content">
+            <h2 class="screenshot-title">Calendar Page</h2>
+        </div>
+    </div>
+
+    <!-- Bookings -->
+    <div class="screenshot-section">
+        <img src="D:\Portfolio Website\Bookings.PNG" alt="Settings Page" class="screenshot-img" />
+        <div class="screenshot-content">
+            <h2 class="screenshot-title">Bookings Page</h2>
+        </div>
+    </div>
+
+    <!-- Chats -->
+        <div class="screenshot-section">
+            <img src="D:\Portfolio Website\Chats.png" alt="Settings Page" class="screenshot-img" />
+            <div class="screenshot-content">
+                <h2 class="screenshot-title">Chats Page</h2>
+            </div>
+        </div>
+
+
+    <!-- Course Materials -->
+    <div class="screenshot-section">
+        <img src="D:\Portfolio Website\Course.PNG" alt="Signup" class="screenshot-img" />
+        <div class="screenshot-content">
+            <h2 class="screenshot-title">Course Materials</h2>
+        </div>
+    </div>
+</div>
+
+
+ 
+
+
+<script>
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Add scroll effect to navigation
+    window.addEventListener('scroll', function() {
+        const nav = document.querySelector('nav');
+        if (window.scrollY > 100) {
+            nav.style.background = 'rgba(255, 255, 255, 0.98)';
+        } else {
+            nav.style.background = 'rgba(255, 255, 255, 0.95)';
+        }
+    });
+</script>
+
+</body>
+</html>
